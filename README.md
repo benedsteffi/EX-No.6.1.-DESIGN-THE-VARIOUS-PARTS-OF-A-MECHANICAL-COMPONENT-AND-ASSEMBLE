@@ -25,29 +25,38 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7162e479-2c10-478d-99e8-8d7f68323bb5" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/7162e479-2c10-478d-99e8-8d7f68323bb5" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7d7dbc35-27f9-4a84-a9ad-1405954887d9" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/7d7dbc35-27f9-4a84-a9ad-1405954887d9" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e93df8d2-5255-4aaa-a2bc-ceb280a2fd8c" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e93df8d2-5255-4aaa-a2bc-ceb280a2fd8c" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ae2a4dae-e7bd-4262-8d51-7c52de605e61" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/ae2a4dae-e7bd-4262-8d51-7c52de605e61" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b144229a-5e82-4473-8fb3-81460c2f2681" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/b144229a-5e82-4473-8fb3-81460c2f2681" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/419a3d03-1a36-4d4c-ad65-8bf511e5cb91" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/419a3d03-1a36-4d4c-ad65-8bf511e5cb91" />
 
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ae903d86-c985-440b-96c6-de2d03f27485" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/ae903d86-c985-440b-96c6-de2d03f27485" />
 
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/2904f733-df5a-41e9-b9e0-8f58c0b88267" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/2904f733-df5a-41e9-b9e0-8f58c0b88267" />
+
+
+
+ 1.Choose a plane, draw the main outline, and set its outer dimensions.
+2.Finish the sketch and extrude it to the base thickness.
+3.Sketch on a face, draw any raised bosses or connecting shapes, and extrude them.
+4.Sketch any side lugs or ears and extrude them onto the part.
+5.Draw circles at the hole positions and use Extrude Cut through the part.
+6.Apply Fillet to round sharp corners and edges.
 
 ## INPUT: 
 
