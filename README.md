@@ -25,25 +25,39 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7162e479-2c10-478d-99e8-8d7f68323bb5" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7d7dbc35-27f9-4a84-a9ad-1405954887d9" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e93df8d2-5255-4aaa-a2bc-ceb280a2fd8c" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ae2a4dae-e7bd-4262-8d51-7c52de605e61" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b144229a-5e82-4473-8fb3-81460c2f2681" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/419a3d03-1a36-4d4c-ad65-8bf511e5cb91" />
+
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/ae903d86-c985-440b-96c6-de2d03f27485" />
+
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/2904f733-df5a-41e9-b9e0-8f58c0b88267" />
 
 ## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/8d158b82-c164-4fda-aac1-cf1a60b2a5bf" />
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+
+<img width="798" height="565" alt="Screenshot 2026-12-04 155044" src="https://github.com/user-attachments/assets/d1fac544-d16e-4fd7-8267-38b442381b55" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
