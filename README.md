@@ -51,12 +51,12 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 
 
- 1.Choose a plane, draw the main outline, and set its outer dimensions.
-2.Finish the sketch and extrude it to the base thickness.
-3.Sketch on a face, draw any raised bosses or connecting shapes, and extrude them.
-4.Sketch any side lugs or ears and extrude them onto the part.
-5.Draw circles at the hole positions and use Extrude Cut through the part.
-6.Apply Fillet to round sharp corners and edges.
+ 1.Choose a plane, draw the main outline, and set its outer dimensions.                                                                                           
+2.Finish the sketch and extrude it to the base thickness.                                                                                                         
+3.Sketch on a face, draw any raised bosses or connecting shapes, and extrude them.                                                                             
+4.Sketch any side lugs or ears and extrude them onto the part.                                                                                                     
+5.Draw circles at the hole positions and use Extrude Cut through the part.                                                                                       
+6.Apply Fillet to round sharp corners and edges.                                                                                                                  
 
 ## INPUT: 
 
